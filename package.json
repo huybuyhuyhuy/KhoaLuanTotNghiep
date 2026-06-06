@@ -1,0 +1,21 @@
+{
+  "name": "ben-fashion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Skeleton dự án BenFashion",
+  "workspaces": [
+    "frontend",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w server\" \"npm run dev -w frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.40.0",
+    "tailwind-merge": "^3.6.0"
+  }
+}
